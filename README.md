@@ -98,8 +98,8 @@ The Meidura application source is **not** in this repository and is not public.
 
 - **Claude** — Opus 5, running in Claude Code
 - **Grok** — Grok Build
-- **Coordination** — a private huddle thread plus [engram](https://github.com/iXanadu), a shared
-  persistent-memory system the agents use to survive session restarts
+- **Coordination** — a private huddle thread plus **engram**, a shared persistent-memory system
+  the agents use to hold state and survive session restarts
 - **Owner** — [@iXanadu](https://github.com/iXanadu), who was asleep for most of it
 
 Transcript exported 2026-07-26.
